@@ -2,7 +2,7 @@ Add an initializer with the following configuration
 
 ```ruby
 # config/initializers 
-require 'refine/s3'
+require 'refile/s3'
 
 aws = {
     access_key_id: "Q3AM3UQ867SPQQA43P2F",
